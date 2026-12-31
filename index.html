@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI NIFTY SMART</title>
+<style>
+body {
+  margin: 0;
+  padding: 20px;
+  background: #0b1220;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+h1 {
+  text-align: center;
+  color: #65d6a5;
+}
+.card {
+  background: #192941;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 18px;
+  text-align: center;
+}
+.signal {
+  font-size: 38px;
+  color: #ffc857;
+  font-weight: bold;
+}
+.info {
+  padding: 12px;
+  border-bottom: 1px solid #34445c;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  background: #168b61;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  font-size: 18px;
+}
+</style>
+</head>
+<body>
+
+<h1>AI NIFTY SMART</h1>
+<p style="text-align:center">NIFTY 50 | 5 MINUTE</p>
+
+<div class="card">
+  <p>AI SIGNAL</p>
+  <div class="signal" id="signal">WAIT</div>
+  <p id="confidence">Confidence: --</p>
+</div>
+
+<div class="card">
+  <div class="info">Market: NIFTY 50</div>
+  <div class="info">Timeframe: 5 Minutes</div>
+  <div class="info">Minimum confidence: 90%</div>
+  <div class="info">Upstox: Not Connected</div>
+</div>
+
+<button onclick="resetSignal()">RESET</button>
+
+<p style="text-align:center;color:#9fb0c8;font-size:12px">
+Demo version. Live market data and validated AI are not connected.
+</p>
+
+<script>
+function resetSignal() {
+  document.getElementById("signal").innerText = "WAIT";
+  document.getElementById("confidence").innerText = "Confidence: --";
+}
+</script>
+
+</body>
+</html>
